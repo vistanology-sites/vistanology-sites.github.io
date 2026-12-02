@@ -252,7 +252,7 @@
     'fios-pdo': {
       title: 'Fios PDO', category: 'rosto', image: 'care-k-front.webp', imageAlt: 'Mãos com luvas posicionando fio PDO sob a pele durante atendimento — acervo real',
       variants: [
-        ['Fios PDO tração', 'R$ 300 o par'],
+        ['Fios PDO tração', 'R$ 400 o par'],
         ['Fios PDO bomb', 'R$ 400 o par'],
         ['Fios PDO mesh', 'R$ 400 o par'],
         ['Fios PDO liso', 'R$ 800 a face completa']
@@ -800,7 +800,7 @@
     'harmonizacao-facial': 'a partir de R$ 3.200',
     'harmonizacao-glutea': 'R$ 5.600 · 130 ml',
     'bioestimulador': 'R$ 1.200 a R$ 4.000 por sessão, conforme a opção publicada',
-    'fios-pdo': 'R$ 300 a R$ 800, conforme tipo e região',
+    'fios-pdo': 'R$ 400 a R$ 800, conforme tipo e região',
     'limpeza-de-pele': 'R$ 150'
   };
 
@@ -1087,7 +1087,7 @@
     render(0);
   }
 
-  function openLocation() {    openContent(`<div class="location-layout">${photoMarkup('inauguration-facade.webp', 'Fachada real da Aline Rodrigues')}<div class="location-copy"><p class="eyebrow">Praia Grande · São Paulo</p><h2 id="dialog-title">Reconheça o espaço.</h2><p>Esta é a fachada registrada no acervo da Aline Rodrigues.</p><p class="address-line"><strong>Av. Presidente Kennedy, 13049</strong><br>Caiçara · Praia Grande — SP · CEP 11707-000</p><p class="notice">Segunda a sábado, das 09h às 18h. Domingos a clínica não abre. Atendimento com hora marcada.</p><div class="dialog-actions"><a class="button button-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=Aline%20Rodrigues%20est%C3%A9tica%20humanizada%20Praia%20Grande" target="_blank" rel="noopener">Abrir rota no Google Maps ↗</a><button class="button button-ghost" type="button" data-dialog-interest="Confirmar horário e preparar visita">Conversar sobre um horário</button></div></div></div>`);
+  function openLocation() {    openContent(`<div class="location-layout">${photoMarkup('inauguration-facade.webp', 'Fachada real da Aline Rodrigues')}<div class="location-copy"><p class="eyebrow">Praia Grande · São Paulo</p><h2 id="dialog-title">Reconheça o espaço.</h2><p>Esta é a fachada registrada no acervo da Aline Rodrigues.</p><p class="address-line"><strong>Av. Presidente Kennedy, 13211</strong><br>Caiçara · Praia Grande — SP · CEP 11707-000</p><p class="notice">Segunda a sábado, das 09h às 18h. Domingos a clínica não abre. Atendimento com hora marcada.</p><div class="dialog-actions"><a class="button button-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=Aline%20Rodrigues%20est%C3%A9tica%20humanizada%20Praia%20Grande" target="_blank" rel="noopener">Abrir rota no Google Maps ↗</a><button class="button button-ghost" type="button" data-dialog-interest="Confirmar horário e preparar visita">Conversar sobre um horário</button></div></div></div>`);
   }
 
   function initLocation() {
@@ -1141,7 +1141,7 @@
     const entries = [
       ['Interesse', flowState.interest], ['Transporte', flowState.transport], ['Nome', flowState.name || 'Não informado'],
       ['Origem', flowState.origin || 'Não informada'], ['Período', flowState.period || 'Não informado'],
-      ['Localização', location], ['Dúvida', flowState.question || 'Nenhuma'], ['Destino', 'Av. Presidente Kennedy, 13049 · Caiçara, Praia Grande (SP)']
+      ['Localização', location], ['Dúvida', flowState.question || 'Nenhuma'], ['Destino', 'Av. Presidente Kennedy, 13211 · Caiçara, Praia Grande (SP)']
     ];
     $('#flow-summary').replaceChildren(...entries.map(([label, value]) => {
       const row = document.createElement('div');
